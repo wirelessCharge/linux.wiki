@@ -7,3 +7,5 @@ https://github.com/wirelessCharge/linux.git
 #### ./install_rpi_kernel_img.sh
 ### ftrace 설정
 #### irq_trace_ftrace.sh 
+### ftrace 로그 라즈비안시스템에서 안전하게 추출하는 스크립트
+#### get_ftrace.sh
